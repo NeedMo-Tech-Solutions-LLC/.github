@@ -14,9 +14,19 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/NeedMo-Tech-Solutions-LLC?style=for-the-badge&logo=github&label=Stars)](https://github.com/NeedMo-Tech-Solutions-LLC?tab=repositories)
 
+[![Contribution Snake workflow status](https://img.shields.io/github/actions/workflow/status/NeedMo-Tech-Solutions-LLC/.github/snake.yml?branch=main&style=for-the-badge&label=Contribution%20Snake)](https://github.com/NeedMo-Tech-Solutions-LLC/.github/actions/workflows/snake.yml)
+
 </div>
 
 ---
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NeedMo-Tech-Solutions-LLC/.github/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NeedMo-Tech-Solutions-LLC/.github/output/github-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/NeedMo-Tech-Solutions-LLC/.github/output/github-snake.svg" />
+</picture>
 
 ## 🚀 About Us
 
