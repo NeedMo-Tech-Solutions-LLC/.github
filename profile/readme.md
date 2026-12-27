@@ -1,32 +1,44 @@
-
-# ⚡ NeedMo Tech Solutions LLC
-# 🌐 Website: [motechs.dev](https://motechs.dev/)
----
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A00,100:FF2D00&height=180&section=header&text=NeedMo%20Tech%20Solutions&fontColor=ffffff&fontSize=44&animation=fadeIn&fontAlignY=35" width="100%" alt="Header" />
 
-### Data • Technology • Consulting • Support
+  <a href="https://github.com/NeedMo-Tech-Solutions-LLC">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1100&color=FF7A18&center=true&vCenter=true&width=900&lines=Data+%E2%80%A2+Technology+%E2%80%A2+Consulting+%E2%80%A2+Support;Solving+real+problems+with+data+and+technology;Cloud+%E2%80%A2+Automation+%E2%80%A2+Software+%E2%80%A2+Analytics" alt="Typing SVG" />
+  </a>
 
-**Solving real problems with data and technology.**
+  <p>
+    <a href="https://motechs.dev/">
+      <img src="https://img.shields.io/badge/Website-motechs.dev-FF5A00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+    </a>
+    <a href="https://github.com/NeedMo-Tech-Solutions-LLC">
+      <img src="https://img.shields.io/github/followers/NeedMo-Tech-Solutions-LLC?style=for-the-badge&logo=github&logoColor=white&color=FF5A00&label=Followers" alt="GitHub followers" />
+    </a>
+    <a href="https://github.com/NeedMo-Tech-Solutions-LLC?tab=repositories">
+      <img src="https://img.shields.io/github/stars/NeedMo-Tech-Solutions-LLC?style=for-the-badge&logo=github&logoColor=white&color=FF5A00&label=Stars" alt="GitHub stars" />
+    </a>
+  </p>
 
-<br>
-
-[![GitHub followers](https://img.shields.io/github/followers/NeedMo-Tech-Solutions-LLC?style=for-the-badge&logo=github&label=Followers)](https://github.com/NeedMo-Tech-Solutions-LLC)
-
-[![GitHub stars](https://img.shields.io/github/stars/NeedMo-Tech-Solutions-LLC?style=for-the-badge&logo=github&label=Stars)](https://github.com/NeedMo-Tech-Solutions-LLC?tab=repositories)
-
-[![Contribution Snake workflow status](https://img.shields.io/github/actions/workflow/status/NeedMo-Tech-Solutions-LLC/.github/snake.yml?branch=main&style=for-the-badge&label=Contribution%20Snake)](https://github.com/NeedMo-Tech-Solutions-LLC/.github/actions/workflows/snake.yml)
-
+  <p>
+    <a href="https://github.com/NeedMo-Tech-Solutions-LLC/.github/actions/workflows/snake.yml">
+      <img src="https://img.shields.io/github/actions/workflow/status/NeedMo-Tech-Solutions-LLC/.github/snake.yml?branch=main&style=for-the-badge&label=Contribution%20Snake" alt="Contribution Snake workflow status" />
+    </a>
+  </p>
 </div>
 
 ---
 
 ## 🐍 Contribution Snake
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NeedMo-Tech-Solutions-LLC/.github/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NeedMo-Tech-Solutions-LLC/.github/output/github-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/NeedMo-Tech-Solutions-LLC/.github/output/github-snake.svg" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NeedMo-Tech-Solutions-LLC/.github/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NeedMo-Tech-Solutions-LLC/.github/output/github-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/NeedMo-Tech-Solutions-LLC/.github/output/github-snake.svg" />
+  </picture>
+</p>
+
+> This snake visualizes contributions from **@000Matvey000** because GitHub organization accounts do not have user-style contribution graphs.
+
+---
 
 ## 🚀 About Us
 
@@ -63,3 +75,7 @@ Building applications, scripts, APIs, integrations, internal tools, and automate
 Working with cloud platforms, databases, APIs, servers, development environments, and the infrastructure that modern applications depend on.
 
 ---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2D00,100:FF6A00&height=120&section=footer" width="100%" alt="Footer" />
+</p>
